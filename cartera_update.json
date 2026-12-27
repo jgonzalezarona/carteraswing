@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-19T00:46:32+00:00",
-  "eurusd": 1.0672,
+  "generado": "2026-12-25T23:29:56+00:00",
+  "eurusd": 1.07,
   "amplitud": {
-    "pasan": 102,
+    "pasan": 126,
     "total": 578
   },
   "valores": {
@@ -11,31 +11,31 @@
       "trend_template": false,
       "rs_ok": true,
       "earnings_dias": null,
-      "cierre": 357.36,
+      "cierre": 365.52,
       "divisa": "USD"
     },
     "NTAP": {
       "ema21_ok": true,
       "trend_template": true,
       "rs_ok": true,
-      "earnings_dias": 74,
-      "cierre": 198.07,
+      "earnings_dias": 68,
+      "cierre": 206.18,
       "divisa": "USD"
     },
     "PANW": {
       "ema21_ok": true,
       "trend_template": true,
       "rs_ok": true,
-      "earnings_dias": 58,
-      "cierre": 487.45,
+      "earnings_dias": 52,
+      "cierre": 500.95,
       "divisa": "USD"
     },
     "CRL": {
       "ema21_ok": true,
       "trend_template": true,
       "rs_ok": true,
-      "earnings_dias": 59,
-      "cierre": 345.66,
+      "earnings_dias": 53,
+      "cierre": 360.28,
       "divisa": "USD"
     },
     "DELL": {
@@ -43,7 +43,7 @@
       "trend_template": false,
       "rs_ok": true,
       "earnings_dias": null,
-      "cierre": 354.25,
+      "cierre": 369.71,
       "divisa": "USD"
     },
     "APH": {
@@ -51,31 +51,31 @@
       "trend_template": false,
       "rs_ok": false,
       "earnings_dias": null,
-      "cierre": 78.62,
+      "cierre": 78.47,
       "divisa": "USD"
     },
     "CNC": {
-      "ema21_ok": false,
+      "ema21_ok": true,
       "trend_template": false,
       "rs_ok": true,
       "earnings_dias": null,
-      "cierre": 62.35,
+      "cierre": 64.35,
       "divisa": "USD"
     },
     "DXCM": {
       "ema21_ok": true,
-      "trend_template": false,
+      "trend_template": true,
       "rs_ok": false,
-      "earnings_dias": null,
-      "cierre": 79.15,
+      "earnings_dias": 47,
+      "cierre": 81.62,
       "divisa": "USD"
     },
     "CRWD": {
       "ema21_ok": true,
       "trend_template": true,
       "rs_ok": true,
-      "earnings_dias": 72,
-      "cierre": 255.14,
+      "earnings_dias": 66,
+      "cierre": 259.64,
       "divisa": "USD"
     },
     "FCX": {
@@ -83,23 +83,23 @@
       "trend_template": false,
       "rs_ok": false,
       "earnings_dias": null,
-      "cierre": 50.89,
+      "cierre": 51.18,
       "divisa": "USD"
     },
     "IDR.MC": {
       "ema21_ok": true,
       "trend_template": true,
       "rs_ok": true,
-      "earnings_dias": 66,
-      "cierre": 66.74,
+      "earnings_dias": 60,
+      "cierre": 71.28,
       "divisa": "EUR"
     },
     "GRMN": {
-      "ema21_ok": false,
-      "trend_template": false,
+      "ema21_ok": true,
+      "trend_template": true,
       "rs_ok": true,
-      "earnings_dias": null,
-      "cierre": 274.54,
+      "earnings_dias": 53,
+      "cierre": 285.71,
       "divisa": "USD"
     }
   }
